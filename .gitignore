@@ -1,3 +1,12 @@
+# RPM build
+*.rpm
+rpmbuild/
+
+# Debian build
+*.deb
+*.changes
+*.buildinfo
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
